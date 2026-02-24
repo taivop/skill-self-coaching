@@ -1,0 +1,4 @@
+version: 1
+display_name: Karu Learning
+short_description: Personalized self-coaching for work skill growth
+default_prompt: Help me run the Karu learning workflow for my active projects.
