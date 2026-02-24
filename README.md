@@ -43,6 +43,13 @@ A local filesystem-based skill that manages:
 5. Run weekly reviews and adjust theme difficulty.
 6. Archive completed or stale projects in `karu-learning/workspace/archive/`.
 
+## Quick Skill Test Prompts
+
+- "Help me set up a new learning project for becoming better at architecture reviews in 8 weeks."
+- "I have two active projects. Pick one for today's 60-minute session and generate the daily plan."
+- "Run a weekly review for project `api-discovery` and propose the next 3 sessions."
+- "Archive project `typescript-core` and define a reactivation trigger."
+
 ## Repository Layout
 
 - `karu-learning/SKILL.md` - core instructions and workflow

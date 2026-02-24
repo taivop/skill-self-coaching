@@ -114,6 +114,14 @@ If accountability is missing, require one:
 - Buddy/peer check-in
 - Public update habit
 
+## Default Decisions
+
+Use defaults first to reduce option overload:
+1. Session length: 60 minutes
+2. Weekly plan: next 3 sessions
+3. Accountability: manager check-in
+4. If uncertain between several options, present at most 3 options and recommend one
+
 ## Difficulty Calibration
 
 If repeated `too easy`:
@@ -131,6 +139,15 @@ When several projects exist:
 2. Select project.
 3. Write only to selected project files.
 4. Update registry timestamps and next session.
+
+## Output Validation
+
+Before finalizing an answer, verify:
+1. One project context is selected.
+2. Plan includes at least one active-practice artifact.
+3. Daily review metrics are explicitly included.
+4. Accountability is confirmed.
+5. Next session is concrete and scheduled.
 
 ## References
 
